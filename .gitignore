@@ -1,0 +1,26 @@
+# Download directories
+downloads/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# OS files
+.DS_Store
+*.swp
+*.swo
+
+# Audio files
+*.mp3
+*.m4a
+*.webm
+*.mp4
+*.webp
+*.png
+*.jpg
